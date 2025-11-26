@@ -8,7 +8,7 @@ app.use(cors());
 app.use(express.json());
 
 // MongoDB connection
-mongoose.connect("mongodb://127.0.0.1:27017/todolist")
+mongoose.connect("mongodb+srv://deepakanitha1426_db_user:3iTLGy3lN8rVlcci@cluster0.fatl570.mongodb.net/todoDB?retryWrites=true&w=majority")
     .then(() => console.log("MongoDB Connected"))
     .catch((err) => console.log(err));
 
